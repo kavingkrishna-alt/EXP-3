@@ -43,6 +43,12 @@ To control the status of the given lamp by using two-way switches.
 8. Screw the accessories on the board and switch on the supply.
 9. Test the circuit for all possible combinations of switch positions.
 
+CIRCUIT DIAGRAM
+<img width="1600" height="843" alt="image" src="https://github.com/user-attachments/assets/424ff13c-1455-49bd-bb38-ebeef1ddecfb" />
+
+<img width="1600" height="1061" alt="image" src="https://github.com/user-attachments/assets/de674666-f425-4266-a706-8112d8b2f1eb" />
+
+
 ## A. DIRECT CONNECTION
 
 <img width="1600" height="764" alt="WhatsApp Image 2026-11-18 at 2 35 09 PM" src="https://github.com/user-attachments/assets/0648b9cc-80ce-4bb7-ba9c-12bc05c7ecf2" />
